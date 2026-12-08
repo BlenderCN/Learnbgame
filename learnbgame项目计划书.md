@@ -1,4 +1,4 @@
-# [这是关于learnbgame游戏项目的计划书](https://github.com/BlenderCN/Learnbgame/tree/master/HoudiniEngineForUnreal)。
+# [这是关于learnbgame游戏项目的计划书](https://github.com/BlenderCN/Learnbgame/tree/master/UnreaLearnbgame)。
 
 [金融经济系统]()————拍卖会系统/货币体系
 
