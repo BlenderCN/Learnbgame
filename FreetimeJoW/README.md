@@ -12,7 +12,7 @@
 基于Learnbgame项目的Freetime工作流程
 实时录屏实况转播，大众监督
 
-#	启动资金----X w+
+#	[启动资金----X w+](https://github.com/BlenderCN/Learnbgame/blob/master/FreetimeJoW/%E8%B4%A2%E5%8A%A1%E4%B8%8E%E5%90%AF%E5%8A%A8%E8%B5%84%E9%87%91.md)
 *	worker每月固定薪资x元 * a = ?w，?w * 12 = ?w, x * 5 = ?w.
 *	电脑配置?w * 20 = ?w,
 *	办公场地：？
